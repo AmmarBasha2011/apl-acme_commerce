@@ -1,0 +1,20 @@
+{
+  "name": "acme_commerce",
+  "package": "acme-commerce",
+  "version": "1.0.0",
+  "title": "مكتبة acme_commerce للغة APL",
+  "description": "مكتبة acme_commerce للغة APL. كلمات عربية للغة APL تلف حزمة acme_commerce.",
+  "entry": "acme_commerce_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "acme-commerce"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "acme_commerce"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-acme_commerce"
+}
